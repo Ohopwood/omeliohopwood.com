@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omelio Hopwood — Software Engineer</title>
+<meta name="description" content="Omelio Hopwood is a senior software engineer in Milwaukee building production systems in PHP and Python, and AI agents that are useful and safe.">
+<meta property="og:title" content="Omelio Hopwood — Software Engineer">
+<meta property="og:description" content="Production systems in PHP and Python, now with AI agents inside them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.omeliohopwood.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header wrap">
+  <a class="logo" href="#top">Omelio Hopwood</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#plans">Plans</a>
+    <a href="#homelab">Homelab</a>
+    <a href="#devenv">Dev setup</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="top" class="hero wrap">
+  <p class="eyebrow">Milwaukee, WI · Senior Engineer</p>
+  <h1>I build production systems — now with AI agents inside them.</h1>
+  <p class="lede">12 years shipping PHP and Magento in production. Now building AI tooling in Python — agents, evaluation and guardrails for systems that don’t give the same answer twice — while pursuing a master’s in data science.</p>
+  <div class="actions">
+    <a class="btn btn-solid" href="#work">See my work</a>
+    <a class="btn btn-line" href="#contact">Get in touch</a>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap principles">
+    <div><h2>Platform first</h2><p>Reusable pieces other people can adopt, not one-off demos.</p></div>
+    <div><h2>Measured, not guessed</h2><p>Every AI feature ships with a test set and a score.</p></div>
+    <div><h2>Safe by default</h2><p>Read-only first, humans approve changes, unknowns fail closed.</p></div>
+  </div>
+</section>
+
+<section id="work" class="wrap section">
+  <p class="eyebrow">Selected work</p>
+  <h2 class="section-title">Projects</h2>
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-head"><h3>delistening</h3><span class="tag tag-live">Live alpha</span></div>
+      <p>A music platform for independent artists, built solo: stream-to-own, a fan wallet and artist payouts. Polyglot services in Symfony/PHP, Rust and Python, with a fraud-detection pipeline and audio signal processing.</p>
+      <p class="stack">PHP · Symfony · Rust · Python · WebSockets · Docker</p>
+      <a class="more" href="https://alpha.delistening.app">Try the alpha →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><h3>Rating Auditor</h3><span class="tag tag-wip">In progress</span></div>
+      <p>Keeps kids’ profiles on my Emby media server safe. It checks every movie and show against its official US rating and flags anything rated too permissively. Read-only by design: a person approves every change.</p>
+      <p class="stack">Python · Emby API · TMDb · pytest</p>
+      <a class="more" href="https://github.com/Ohopwood/rating-auditor">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><h3>Magento Store Health Agent</h3><span class="tag tag-plan">Planned</span></div>
+      <p>An MCP server in PHP that gives AI agents safe, read-only access to a Magento store’s health and security checks, plus a Python agent that writes a prioritized report — scored against stores broken on purpose.</p>
+      <p class="stack">PHP · MCP · Python · Claude API · Evals</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><h3>Agent platform kit</h3><span class="tag tag-plan">Planned</span></div>
+      <p>The shared Python foundation under my agents: model routing with cost logging, guardrails for validation and redaction, and an evaluation runner that scores every prompt or model change.</p>
+      <p class="stack">Python · Pydantic · Claude API · Ollama</p>
+    </article>
+
+  </div>
+  <h3 class="subhead">Tools I built for my team</h3>
+  <p class="intro">Built with AI as a pair programmer: I designed each tool, reviewed every change and made sure it was tested.</p>
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-head"><h3>mage-recon</h3><span class="tag tag-work">Work tool</span></div>
+      <p>Moves a Magento 2 source install onto Composer without touching the original. It works out the true Magento version by matching every core package against Adobe’s releases, finds changes made to core and turns them into assignable work items, then “grafts” the site’s own code onto a fresh Composer project beside the original.</p>
+      <p class="stack">Python (standard library only) · git · DDEV · Composer · pytest</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><h3>magento-logger-migrate</h3><span class="tag tag-work">Work tool</span></div>
+      <p>Moves a Magento 2 module off the deprecated laminas-log package and onto Monolog with Magento-native dependency injection. It inspects the module, shows a planned diff, applies it with backups and automatic rollback on any failure, then verifies the result.</p>
+      <p class="stack">PHP 8.2 · Symfony Console · Monolog · PHPUnit</p>
+    </article>
+
+  </div>
+  <p class="code-links">More code on <a href="https://github.com/Ohopwood">GitHub</a> and <a href="https://codeberg.org/YOUR-CODEBERG-USERNAME">Codeberg</a>.</p>
+</section>
+
+<section id="plans" class="wrap section">
+  <p class="eyebrow">Where I’m headed</p>
+  <h2 class="section-title">Plans</h2>
+  <ol class="timeline">
+    <li>
+      <span class="when">Now</span>
+      <div><h3>Python, the professional way</h3><p>Moving from PHP to Python with real projects: typed code, tests first, and tools I actually use at home.</p></div>
+    </li>
+    <li>
+      <span class="when">Now</span>
+      <div><h3>Master’s in data science</h3><p>Pursuing a master’s in data science and applied AI, starting with Introduction to Data Science. The statistics and evaluation methods feed straight into how I test AI systems.</p></div>
+    </li>
+    <li>
+      <span class="when">Next</span>
+      <div><h3>Agents with evals</h3><p>Finishing the Rating Auditor and the Magento Store Health Agent, each with a hand-labeled test set and published scores.</p></div>
+    </li>
+    <li>
+      <span class="when">Then</span>
+      <div><h3>One platform, many agents</h3><p>Pulling the shared parts into a reusable platform kit, and writing up what I learn along the way.</p></div>
+    </li>
+    <li>
+      <span class="when">Goal</span>
+      <div><h3>AI platform engineering</h3><p>Building the tools, guardrails and evaluation standards that help whole engineering teams ship AI safely.</p></div>
+    </li>
+  </ol>
+</section>
+
+<section id="homelab" class="wrap section">
+  <p class="eyebrow">Off the clock</p>
+  <h2 class="section-title">Homelab &amp; hobbies</h2>
+  <div class="cards cards-3">
+    <article class="card">
+      <h3>Unraid homelab</h3>
+      <p>A Ryzen 7 server with 128 GB of RAM running my self-hosted stack in containers: a Forgejo Git mirror, databases, staging environments and local AI tools.</p>
+    </article>
+    <article class="card">
+      <h3>Emby media server</h3>
+      <p>The family’s movies and shows, with separate kids’ profiles — which is exactly why I built the Rating Auditor.</p>
+    </article>
+    <article class="card">
+      <h3>Building computers</h3>
+      <p>Picking parts, building and tuning machines — the homelab server included.</p>
+    </article>
+  </div>
+</section>
+
+<section id="devenv" class="wrap section">
+  <p class="eyebrow">How I work</p>
+  <h2 class="section-title">Local development</h2>
+  <p class="intro">Every project I touch runs locally in DDEV on Docker, matched to production, so anyone can clone it and be working in minutes.</p>
+  <div class="cards cards-3">
+    <article class="card">
+      <h3>A fleet of Magento sites</h3>
+      <p>Standardized DDEV environments for about a dozen Magento 2 client sites, each pinned to its production PHP version, with MariaDB, OpenSearch or Elasticsearch, phpMyAdmin and Mutagen file sync as needed.</p>
+      <p class="stack">DDEV · Docker · Magento 2 · MariaDB · OpenSearch</p>
+    </article>
+    <article class="card">
+      <h3>Custom commands</h3>
+      <p>Repeatable chores become one command: <code>ddev localize-magento</code> points an imported production database at the local site, and <code>ddev pull-prod</code> brings production data into delistening’s dev stack.</p>
+      <p class="stack">Bash · DDEV commands · Database snapshots</p>
+    </article>
+    <article class="card">
+      <h3>A polyglot monorepo</h3>
+      <p>delistening runs as one DDEV project: Symfony and Postgres at the core, plus Python audio analysis, ingestion, real-time, Redis and ClickHouse services, each built from its production Dockerfile and secured with signed service-to-service tokens.</p>
+      <p class="stack">Docker Compose · Symfony · Python · Postgres · ClickHouse</p>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="wrap section split">
+  <div>
+    <p class="eyebrow">Experience</p>
+    <h2 class="section-title">12 years in production</h2>
+  </div>
+  <div class="entries">
+    <div class="entry">
+      <h3>Senior Developer — Resource Innovations</h3>
+      <p>Platform and DevOps work across a fleet of Magento applications: repository management, Composer installs, deployment pipelines, fleet-wide security remediation, and data integrations for energy-efficiency programs.</p>
+    </div>
+    <div class="entry">
+      <h3>Previously</h3>
+      <p>The Boelter Companies · Vortex Optics · Sitesquad · Trivera · Bear Group · Gross Automation</p>
+    </div>
+    <div class="entry">
+      <h3>Education &amp; service</h3>
+      <p>B.S. Information Science &amp; Technology, University of Wisconsin–Milwaukee · Pursuing a master’s in data science and applied AI · U.S. Air Force veteran</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="wrap section">
+  <p class="eyebrow">Skills</p>
+  <h2 class="section-title">What I work with</h2>
+  <div class="cards">
+    <div class="card card-dark">
+      <h3>Production, every day</h3>
+      <p>PHP · Magento 2 · Symfony · Laravel · MariaDB/MySQL · Redis · RabbitMQ · Docker · DDEV · CI/CD · Git · Linux</p>
+    </div>
+    <div class="card">
+      <h3>Learning and building</h3>
+      <p>Python · Claude API &amp; Agent SDK · MCP servers · evaluations for AI systems · guardrails · local models (Ollama) · Rust</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap section">
+  <div class="contact">
+    <h2>Building something with AI? Let’s talk.</h2>
+    <p>Open to AI platform, applied AI and senior backend roles — remote or in the Milwaukee area.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+      <a class="btn btn-line" href="https://github.com/Ohopwood">GitHub</a>
+      <a class="btn btn-line" href="https://codeberg.org/YOUR-CODEBERG-USERNAME">Codeberg</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>© 2026 Omelio Hopwood · Milwaukee, Wisconsin</p>
+</footer>
+
+</body>
+</html>
