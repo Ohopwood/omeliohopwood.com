@@ -3,211 +3,364 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Omelio Hopwood — Software Engineer</title>
-<meta name="description" content="Omelio Hopwood is a senior software engineer in Milwaukee with 12 years of production PHP and Magento, now using AI coding tools to build targeted tools for work, personal projects and websites for friends.">
-<meta property="og:title" content="Omelio Hopwood — Software Engineer">
-<meta property="og:description" content="12 years of production PHP and Magento, now building faster with AI as a pair programmer.">
+<title>Omelio Hopwood — Builder, Founder &amp; Tinkerer</title>
+<meta name="description" content="Omelio Hopwood is a Milwaukee-based software engineer, solo founder of delistening, creator of Paradox Sandbox (WheresHoffa), and homelab tinkerer.">
+<meta property="og:title" content="Omelio Hopwood — Builder, Founder &amp; Tinkerer">
+<meta property="og:description" content="Building delistening, running Paradox Sandbox AI research (WheresHoffa), and tinkering with homelabs, hardware, and audio data.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.omeliohopwood.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header wrap">
-  <a class="logo" href="#top">Omelio Hopwood</a>
-  <nav aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#plans">Plans</a>
-    <a href="#homelab">Homelab</a>
-    <a href="#devenv">Dev setup</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">OH</span> Omelio Hopwood</a>
+    <nav aria-label="Main">
+      <a href="#delistening">delistening</a>
+      <a href="#paradox-sandbox">Paradox Sandbox</a>
+      <a href="#hobbies">Hobbies &amp; Homelab</a>
+      <a href="#about">Background</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
 
 <section id="top" class="hero wrap">
-  <p class="eyebrow">Milwaukee, WI · Senior Engineer</p>
-  <h1>I build production systems — now faster, with AI as my pair programmer.</h1>
-  <p class="lede">12 years shipping PHP and Magento in production. Now I use AI coding tools to build targeted tools for my team and my own projects, and to ship websites and apps for friends — like an online ordering site for a local chef — while pursuing a master’s in data science.</p>
+  <p class="eyebrow"><span class="dot"></span> Milwaukee, WI · Builder, Founder &amp; Tinkerer</p>
+  <h1>Building <em>delistening</em>, Paradox Sandbox AI research, and a loud homelab.</h1>
+  <p class="lede">
+    By day I engineer production web systems. Nights and weekends I’m building an independent music engagement platform, running <strong>Paradox Sandbox</strong>—home to my AI historical research project <strong>WheresHoffa</strong>—and tinkering with servers, audio data, and custom PCs.
+  </p>
   <div class="actions">
-    <a class="btn btn-solid" href="#work">See my work</a>
-    <a class="btn btn-line" href="#contact">Get in touch</a>
+    <a class="btn btn-teal" href="#delistening">Explore delistening</a>
+    <a class="btn btn-solid" href="#paradox-sandbox">Explore Paradox Sandbox</a>
+    <a class="btn btn-line" href="#hobbies">Homelab &amp; hobbies</a>
   </div>
-</section>
 
-<section class="band">
-  <div class="wrap principles">
-    <div><h2>Platform first</h2><p>Reusable pieces other people can adopt, not one-off demos.</p></div>
-    <div><h2>Reviewed, not just generated</h2><p>AI drafts the code; I design it, review every change and make sure it’s tested.</p></div>
-    <div><h2>Safe by default</h2><p>Read-only first, humans approve changes, unknowns fail closed.</p></div>
-  </div>
-</section>
-
-<section id="work" class="wrap section">
-  <p class="eyebrow">Selected work</p>
-  <h2 class="section-title">Projects</h2>
-  <div class="cards">
-
-    <article class="card">
-      <div class="card-head"><h3>delistening</h3><span class="tag tag-live">Live alpha</span></div>
-      <p>A platform for tracking and measuring engagement between listeners and independent artists, built solo — where my interest in music meets my interest in data. Streaming, stream-to-own and artist payouts generate the signal; audio signal processing, a fraud-detection pipeline and analytics in ClickHouse turn it into a real measure of who’s listening and how. Polyglot services in Symfony/PHP, Rust and Python.</p>
-      <p class="stack">PHP · Symfony · Rust · Python · ClickHouse · WebSockets · Docker</p>
-      <a class="more" href="https://alpha.delistening.app">Try the alpha →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>Rating Auditor</h3><span class="tag tag-wip">In progress</span></div>
-      <p>Keeps kids’ profiles on my Emby media server safe. It checks every movie and show against its official US rating and flags anything rated too permissively. Read-only by design: a person approves every change.</p>
-      <p class="stack">Python · Emby API · TMDb · pytest</p>
-    </article>
-
-  </div>
-  <h3 class="subhead">Tools I built for my team</h3>
-  <p class="intro">Built with AI as a pair programmer: I designed each tool, reviewed every change and made sure it was tested.</p>
-  <div class="cards">
-
-    <article class="card">
-      <div class="card-head"><h3>mage-recon</h3><span class="tag tag-work">Work tool</span></div>
-      <p>Moves a Magento 2 source install onto Composer without touching the original. It works out the true Magento version by matching every core package against Adobe’s releases, finds changes made to core and turns them into assignable work items, then “grafts” the site’s own code onto a fresh Composer project beside the original.</p>
-      <p class="stack">Python (standard library only) · git · DDEV · Composer · pytest</p>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>magento-logger-migrate</h3><span class="tag tag-work">Work tool</span></div>
-      <p>Moves a Magento 2 module off the deprecated laminas-log package and onto Monolog with Magento-native dependency injection. It inspects the module, shows a planned diff, applies it with backups and automatic rollback on any failure, then verifies the result.</p>
-      <p class="stack">PHP 8.2 · Symfony Console · Monolog · PHPUnit</p>
-    </article>
-
-  </div>
-  <p class="code-links">More code on <a href="https://github.com/Ohopwood">GitHub</a>, and my Python coursework on <a href="https://www.boot.dev/u/blondtip07">Boot.dev</a>.</p>
-</section>
-
-<section id="plans" class="wrap section">
-  <p class="eyebrow">Where I’m headed</p>
-  <h2 class="section-title">Plans</h2>
-  <ol class="timeline">
-    <li>
-      <span class="when">Now</span>
-      <div><h3>Python, the professional way</h3><p>Moving from PHP to Python with real projects and structured coursework on <a href="https://www.boot.dev/u/blondtip07">Boot.dev</a>: four courses done so far, including object-oriented Python, Git and Linux.</p></div>
-    </li>
-    <li>
-      <span class="when">Now</span>
-      <div><h3>Master’s in data science</h3><p>Pursuing a master’s in data science and applied AI, starting with Introduction to Data Science, to get better at finding, exploring and explaining what’s in the data.</p></div>
-    </li>
-    <li>
-      <span class="when">Next</span>
-      <div><h3>Agents with evals</h3><p>Finishing the Rating Auditor, then building a Magento Store Health Agent: an MCP server in PHP that gives AI agents safe, read-only access to a store’s health and security checks, plus a Python agent that writes a prioritized report. Each ships with a hand-labeled test set and published scores — the health agent is scored against stores broken on purpose.</p></div>
-    </li>
-    <li>
-      <span class="when">Then</span>
-      <div><h3>One platform, many agents</h3><p>Pulling the shared parts into a reusable agent platform kit in Python: model routing with cost logging, guardrails for validation and redaction, and an evaluation runner that scores every prompt or model change.</p></div>
-    </li>
-    <li>
-      <span class="when">Goal</span>
-      <div><h3>AI for data science</h3><p>Using AI to find, clean and explore data and turn it into answers — starting with the listener-to-artist engagement data behind delistening.</p></div>
-    </li>
-  </ol>
-</section>
-
-<section id="homelab" class="wrap section">
-  <p class="eyebrow">Off the clock</p>
-  <h2 class="section-title">Homelab &amp; hobbies</h2>
-  <div class="cards cards-3">
-    <article class="card">
-      <h3>Unraid homelab</h3>
-      <p>A Ryzen 7 server with 128 GB of RAM running my self-hosted stack in containers: a Forgejo Git mirror, databases, staging environments and local AI tools.</p>
-    </article>
-    <article class="card">
-      <h3>Emby media server</h3>
-      <p>The family’s movies and shows, with separate kids’ profiles — which is exactly why I built the Rating Auditor.</p>
-    </article>
-    <article class="card">
-      <h3>Building computers</h3>
-      <p>Picking parts, building and tuning machines — the homelab server included.</p>
-    </article>
-  </div>
-</section>
-
-<section id="devenv" class="wrap section">
-  <p class="eyebrow">How I work</p>
-  <h2 class="section-title">Local development</h2>
-  <p class="intro">Every project I touch runs locally in DDEV on Docker, matched to production, so anyone can clone it and be working in minutes.</p>
-  <div class="cards cards-3">
-    <article class="card">
-      <h3>A fleet of Magento sites</h3>
-      <p>Standardized DDEV environments for about a dozen Magento 2 client sites, each pinned to its production PHP version, with MariaDB, OpenSearch or Elasticsearch, phpMyAdmin and Mutagen file sync as needed.</p>
-      <p class="stack">DDEV · Docker · Magento 2 · MariaDB · OpenSearch</p>
-    </article>
-    <article class="card">
-      <h3>Custom commands</h3>
-      <p>Repeatable chores become one command: <code>ddev localize-magento</code> points an imported production database at the local site, and <code>ddev pull-prod</code> brings production data into delistening’s dev stack.</p>
-      <p class="stack">Bash · DDEV commands · Database snapshots</p>
-    </article>
-    <article class="card">
-      <h3>A polyglot monorepo</h3>
-      <p>delistening runs as one DDEV project: Symfony and Postgres at the core, plus Python audio analysis, ingestion, real-time, Redis and ClickHouse services, each built from its production Dockerfile and secured with signed service-to-service tokens.</p>
-      <p class="stack">Docker Compose · Symfony · Python · Postgres · ClickHouse</p>
-    </article>
-  </div>
-</section>
-
-<section id="experience" class="wrap section split">
-  <div>
-    <p class="eyebrow">Experience</p>
-    <h2 class="section-title">12 years in production</h2>
-  </div>
-  <div class="entries">
-    <div class="entry">
-      <h3>Senior Developer — Resource Innovations</h3>
-      <p>Platform and DevOps work across a fleet of Magento applications: repository management, Composer installs, deployment pipelines, fleet-wide security remediation, and data integrations for energy-efficiency programs.</p>
+  <div class="now-strip" aria-label="Currently working on">
+    <div class="now-item">
+      <span class="now-label">Flagship Venture</span>
+      <span class="now-value">delistening (Alpha)</span>
+      <span class="now-sub">Engagement tracking connecting listeners &amp; indie artists through song structure</span>
     </div>
-    <div class="entry">
-      <h3>Previously</h3>
-      <p>The Boelter Companies · Vortex Optics · Sitesquad · Trivera · Bear Group · Gross Automation</p>
+    <div class="now-item">
+      <span class="now-label">Paradox Sandbox · In Progress</span>
+      <span class="now-value">WheresHoffa</span>
+      <span class="now-sub">AI historical research · provisioning remote server</span>
     </div>
-    <div class="entry">
-      <h3>Education &amp; service</h3>
-      <p>B.S. Information Science &amp; Technology, University of Wisconsin–Milwaukee · Pursuing a master’s in data science and applied AI · U.S. Air Force veteran</p>
+    <div class="now-item">
+      <span class="now-label">On the Workbench</span>
+      <span class="now-value">Unraid + Local AI &amp; Data Science</span>
+      <span class="now-sub">128 GB homelab · Master’s in Data Science</span>
     </div>
   </div>
 </section>
 
-<section id="skills" class="wrap section">
-  <p class="eyebrow">Skills</p>
-  <h2 class="section-title">What I work with</h2>
-  <div class="cards">
-    <div class="card card-dark">
-      <h3>Production, every day</h3>
-      <p>PHP · Magento 2 · Symfony · Laravel · MariaDB/MySQL · Redis · RabbitMQ · Docker · DDEV · CI/CD · Git · Linux</p>
+<section id="delistening" class="wrap section">
+  <div class="flagship">
+    <div>
+      <p class="flagship-eyebrow">Entrepreneurial Project · Solo Founder</p>
+      <div class="flagship-title-row">
+        <h2>delistening</h2>
+        <span class="tag tag-live">Live Alpha</span>
+      </div>
+      <p class="flagship-lede">
+        Where my love for music meets data engineering. <strong>delistening</strong> focuses on tracking and measuring real engagement—using a song’s structure to help listeners and artists connect around the exact parts of a track they enjoy, so independent artists can grow and stay independent.
+      </p>
+
+      <div class="flagship-highlights">
+        <div class="flagship-point">
+          <strong>Song-Structure Engagement</strong>
+          <span>Audio signal processing maps intros, verses, hooks &amp; drops to measure which moments listeners connect with most.</span>
+        </div>
+        <div class="flagship-point">
+          <strong>Listener–Artist Connection</strong>
+          <span>Listeners can jump to favorite sections, loop moments they love, and back artists directly through stream-to-own.</span>
+        </div>
+        <div class="flagship-point">
+          <strong>Real-Time Fraud &amp; Telemetry</strong>
+          <span>ClickHouse analytics + fraud detection turn raw plays into trustworthy engagement signals.</span>
+        </div>
+        <div class="flagship-point">
+          <strong>Polyglot Solo Stack</strong>
+          <span>Built &amp; operated end-to-end as a Dockerized monorepo + installable PWA.</span>
+        </div>
+      </div>
+
+      <div class="pill-row">
+        <span class="pill pill-dark">Symfony / PHP</span>
+        <span class="pill pill-dark">Rust</span>
+        <span class="pill pill-dark">Python Audio DSP</span>
+        <span class="pill pill-dark">ClickHouse</span>
+        <span class="pill pill-dark">Postgres</span>
+        <span class="pill pill-dark">WebSockets</span>
+      </div>
+
+      <div class="flagship-cta">
+        <a class="btn btn-teal" href="https://alpha.delistening.app">Try the Live Alpha →</a>
+        <a class="btn btn-dark-line" href="#connect">Follow the build</a>
+      </div>
     </div>
-    <div class="card">
-      <h3>Learning and building</h3>
-      <p>Python · Claude API &amp; Agent SDK · MCP servers · evaluations for AI systems · guardrails · local models (Ollama) · Rust</p>
+
+    <div class="player-mock" aria-hidden="true">
+      <div class="player-top">
+        <span>DELISTENING // STRUCTURE ENGINE</span>
+        <span>CLICKHOUSE LIVE</span>
+      </div>
+      <div class="player-track">
+        <strong>Independent Track Analysis</strong>
+        <span>Listener–artist engagement by song section</span>
+      </div>
+      <div class="segments">
+        <div class="seg">
+          <div class="seg-bars">
+            <div class="bar" style="height:28%"></div>
+            <div class="bar" style="height:42%"></div>
+            <div class="bar" style="height:36%"></div>
+          </div>
+          <span class="seg-label">Intro</span>
+        </div>
+        <div class="seg">
+          <div class="seg-bars">
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:68%"></div>
+            <div class="bar" style="height:60%"></div>
+            <div class="bar" style="height:74%"></div>
+          </div>
+          <span class="seg-label">Verse</span>
+        </div>
+        <div class="seg active">
+          <div class="seg-bars">
+            <div class="bar" style="height:82%"></div>
+            <div class="bar" style="height:96%"></div>
+            <div class="bar" style="height:88%"></div>
+            <div class="bar" style="height:92%"></div>
+          </div>
+          <span class="seg-label">Hook ★</span>
+        </div>
+        <div class="seg">
+          <div class="seg-bars">
+            <div class="bar" style="height:70%"></div>
+            <div class="bar" style="height:84%"></div>
+            <div class="bar" style="height:64%"></div>
+          </div>
+          <span class="seg-label">Drop</span>
+        </div>
+        <div class="seg">
+          <div class="seg-bars">
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:24%"></div>
+          </div>
+          <span class="seg-label">Outro</span>
+        </div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-box">
+          <b>94%</b>
+          <small>Hook Retention</small>
+        </div>
+        <div class="metric-box">
+          <b>2.4×</b>
+          <small>Loop Replays</small>
+        </div>
+        <div class="metric-box">
+          <b>Clean</b>
+          <small>Bot Filter</small>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="wrap section">
-  <div class="contact">
-    <h2>Hiring a senior engineer? Let’s talk.</h2>
-    <p>Open to AI platform, applied AI and senior backend roles — remote or in the Milwaukee area.</p>
+<section id="paradox-sandbox" class="wrap section">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Paradox Sandbox · AI &amp; Data Lab</p>
+      <h2 class="section-title">Independent lab for AI &amp; experimental tech</h2>
+    </div>
+    <p class="section-desc">
+      <strong>Paradox Sandbox</strong> is my independent laboratory for AI, data engineering, and experimental hobby builds—starting with WheresHoffa and extending to practical home tools and local AI experiments.
+    </p>
+  </div>
+
+  <div class="lab-grid">
+    <article class="card card-featured">
+      <div class="card-head">
+        <h3>WheresHoffa</h3>
+        <span class="tag tag-new">In Progress · R&amp;D</span>
+      </div>
+      <p class="card-sub">AI-Powered Historical Research · Proof of Concept</p>
+      <p>
+        An experimental AI research platform investigating the unsolved disappearance of Jimmy Hoffa through historical records, declassified FBI documents, witness accounts, and public archives. Uses NLP, knowledge graphs, and data engineering to uncover overlooked connections, flag contradictions, trace hearsay to its origins, and weigh competing theories.
+      </p>
+      <p>
+        Designed privacy-first with strict source verification, evidence integrity, and human oversight—treating AI as a disciplined research assistant, never an oracle.
+      </p>
+      <ul class="research-grid" aria-label="Core research areas">
+        <li>Document analysis &amp; OCR</li>
+        <li>Knowledge graphs &amp; relationship mapping</li>
+        <li>Semantic search &amp; retrieval</li>
+        <li>Evidence correlation &amp; contradiction detection</li>
+        <li>Historical geographic analysis</li>
+        <li>Source verification &amp; information lineage</li>
+        <li>Data privacy &amp; security</li>
+      </ul>
+      <div class="card-meta-bar">
+        <span><strong>Initiative:</strong> Paradox Sandbox</span>
+        <span><strong>Current Step:</strong> Provisioning dedicated remote server</span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3>Rating Auditor</h3>
+        <span class="tag tag-wip">Up Next</span>
+      </div>
+      <p>
+        Queued up next to keep kids’ profiles on my Emby media server safe. Checks every movie and show against official US ratings and flags anything rated too permissively—read-only by design so a human approves every change.
+      </p>
+      <div class="pill-row">
+        <span class="pill">Python</span>
+        <span class="pill">Emby API</span>
+        <span class="pill">TMDb</span>
+        <span class="pill">pytest</span>
+      </div>
+      <a class="more" href="https://github.com/Ohopwood">Follow on GitHub →</a>
+    </article>
+  </div>
+
+  <div class="lab-subgrid">
+    <article class="card">
+      <div class="card-head">
+        <h3>Sites &amp; Apps for Friends</h3>
+        <span class="tag tag-teal">AI-Assisted Builds</span>
+      </div>
+      <p>
+        Using AI coding tools to quickly ship real software for people I know—like an online ordering site for a local Milwaukee chef—designed, reviewed, and deployed properly instead of left as rough prototypes.
+      </p>
+      <p class="stack">AI Pair Programming · Web Apps · Practical Shipping</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3>Local AI &amp; Eval Experiments</h3>
+        <span class="tag tag-wip">Tinkering</span>
+      </div>
+      <p>
+        Running local models on my homelab with Ollama and building evaluation harnesses—testing how agents behave on real datasets, starting with the engagement data powering delistening.
+      </p>
+      <p class="stack">Ollama · Claude API · MCP · Python Evals</p>
+    </article>
+  </div>
+</section>
+
+<section id="hobbies" class="wrap section">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Off the Clock</p>
+      <h2 class="section-title">Hobbies, hardware &amp; homelab</h2>
+    </div>
+    <p class="section-desc">
+      When I’m not writing code for delistening or experimenting with AI, I’m usually self-hosting something, dialing in hardware, or digging into music and data.
+    </p>
+  </div>
+
+  <div class="bento">
+    <article class="card span-7">
+      <div class="card-head">
+        <h3>Unraid Homelab</h3>
+        <span class="tag tag-teal">Self-Hosted</span>
+      </div>
+      <p>
+        My own sandbox at home running a full container stack: a private Forgejo Git mirror, databases, staging environments for delistening, Emby, and local AI tooling so I can experiment without cloud bills getting in the way.
+      </p>
+      <div class="spec-grid">
+        <div class="spec"><b>Ryzen 7</b><span>Compute</span></div>
+        <div class="spec"><b>128 GB RAM</b><span>Memory</span></div>
+        <div class="spec"><b>Unraid + Docker</b><span>Platform</span></div>
+      </div>
+    </article>
+
+    <article class="card span-5">
+      <div class="card-head">
+        <h3>PC Building &amp; Tuning</h3>
+        <span class="tag tag-wip">Hardware</span>
+      </div>
+      <p>
+        Picking parts, building from scratch, and tuning thermals and airflow—from workstations to the homelab server itself.
+      </p>
+      <p class="stack">Custom Builds · Linux · Storage &amp; Networking</p>
+    </article>
+
+    <article class="card span-4">
+      <h3>Emby Media Server</h3>
+      <p>
+        Running the family’s movie and TV library with dedicated kids’ profiles—the exact real-world itch that inspired Rating Auditor.
+      </p>
+    </article>
+
+    <article class="card span-4">
+      <h3>Music &amp; Independent Artists</h3>
+      <p>
+        Obsessed with how music is structured and discovered. That curiosity is the whole reason delistening exists.
+      </p>
+    </article>
+
+    <article class="card span-4">
+      <h3>Data Science &amp; Learning</h3>
+      <p>
+        Pursuing a master’s in data science &amp; applied AI while sharpening Python fundamentals on <a href="https://www.boot.dev/u/blondtip07">Boot.dev</a>.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="about-band">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">Background</p>
+      <h2 class="section-title">The day job &amp; craft behind the projects</h2>
+      <p class="about-intro">
+        Everything I build for fun sits on top of 12 years of shipping real production software—so my side projects tend to have Dockerized DDEV setups, tests, and guardrails by habit.
+      </p>
+    </div>
+
+    <div class="about-list">
+      <div class="about-row">
+        <h3>Senior Software Engineer · 12+ Years in Production</h3>
+        <p>Currently at Resource Innovations working on Magento/PHP platforms, DevOps, security, and data integrations. Previously at Vortex Optics, Boelter, Bear Group, Sitesquad, Trivera, and Gross Automation.</p>
+      </div>
+      <div class="about-row">
+        <h3>Work Tools &amp; Reproducible Dev Environments</h3>
+        <p>Standardized DDEV/Docker workflows across fleets of apps and built internal CLI migration tools like <code>mage-recon</code> (Python) and <code>magento-logger-migrate</code> (PHP/Symfony).</p>
+      </div>
+      <div class="about-row">
+        <h3>Education &amp; Service</h3>
+        <p>Pursuing M.S. in Data Science &amp; Applied AI · B.S. Information Science &amp; Technology (UW–Milwaukee) · U.S. Air Force veteran.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="connect" class="wrap section">
+  <div class="connect">
+    <div>
+      <h2>Always happy to talk music tech, AI side projects, or homelabs.</h2>
+      <p>Trying out delistening as an artist or listener, curious about Paradox Sandbox &amp; WheresHoffa, or just want to swap notes on building things? Reach out.</p>
+    </div>
     <div class="actions">
-      <!-- To add: put the address you want public below, then remove the comment markers.
-      <a class="btn btn-solid" href="mailto:YOU@EXAMPLE.COM">Email me</a>
-      -->
-      <a class="btn btn-solid" href="https://www.linkedin.com/in/omeliohopwood/">LinkedIn</a>
-      <a class="btn btn-line" href="https://github.com/Ohopwood">GitHub</a>
-      <!-- To add: save your résumé as resume.pdf next to index.html, then remove the comment markers.
-      <a class="btn btn-line" href="resume.pdf">Résumé (PDF)</a>
-      -->
+      <a class="btn btn-teal" href="https://alpha.delistening.app">Try delistening</a>
+      <a class="btn btn-dark-line" href="https://github.com/Ohopwood">GitHub</a>
+      <a class="btn btn-dark-line" href="https://www.linkedin.com/in/omeliohopwood/">LinkedIn</a>
     </div>
   </div>
 </section>
@@ -215,7 +368,8 @@
 </main>
 
 <footer class="wrap footer">
-  <p>© 2026 Omelio Hopwood · Milwaukee, Wisconsin</p>
+  <span>© 2026 Omelio Hopwood · Milwaukee, Wisconsin</span>
+  <span>Plain HTML &amp; CSS · Zero build step</span>
 </footer>
 
 </body>
