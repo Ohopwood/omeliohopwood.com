@@ -3,8 +3,8 @@
 My personal site: plain HTML and CSS, hosted on GitHub Pages at `www.omeliohopwood.com`. No build step, no framework.
 
 Focuses on:
-- **delistening** — my solo entrepreneurial project for tracking and measuring listener–artist engagement through song structure.
-- **Paradox Sandbox** — my independent lab for AI, data engineering, and experimental hobby projects (including **WheresHoffa** and **Rating Auditor**).
+- **delistening** — my solo entrepreneurial project for direct-to-fan music and engagement analytics through song structure.
+- **Paradox Sandbox** — my self-hosted, privacy-first Swiss cloud research infrastructure and lab for AI, data engineering, and experimental projects (including **WheresHoffa**, private Forgejo repo redundancy for delistening, and **Rating Auditor**).
 - **Hobbies & homelab** — Unraid, custom PC builds, Emby, music, and data science.
 
 ## Preview locally
